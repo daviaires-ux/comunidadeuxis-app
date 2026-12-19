@@ -5,21 +5,21 @@
     "sha256": "884d8a5dc90db173f92594a32ef8b07e0b78f1662b55b4a0941c1a063c260298"
   },
   "beta": {
-    "version": "0.9.2-beta.11",
-    "url": "https://github.com/daviaires-ux/comunidadeuxis-app/releases/download/v0.9.2-beta.11/Comunidade-UXis-Beta-arm64.dmg",
-    "sha256": "91f5b3ab4ae614093cf84be3feac7cbd42eb599fce30027368efb705000df41d"
+    "version": "0.9.2-beta.12",
+    "url": "https://github.com/daviaires-ux/comunidadeuxis-app/releases/download/v0.9.2-beta.12/Comunidade-UXis-Beta-arm64.dmg",
+    "sha256": "cf68b239efb600313c90cabed411b474b8613cd25fccfb6e78558010e0f22fd2"
   },
   "windows": {
     "stable": null,
     "beta": {
-      "version": "0.9.2-beta.11",
+      "version": "0.9.2-beta.12",
       "x64": {
-        "url": "https://github.com/daviaires-ux/comunidadeuxis-app/releases/download/v0.9.2-beta.11/Comunidade-UXis-Beta-Setup-x64.exe",
-        "sha256": "c73aed09d8d126e3e49fbd83493337dde2b380c5268badba57d9f0c0521cd736"
+        "url": "https://github.com/daviaires-ux/comunidadeuxis-app/releases/download/v0.9.2-beta.12/Comunidade-UXis-Beta-Setup-x64.exe",
+        "sha256": "c96e8d7804558ed46292c0ede65c7208d938c350854dc044ab5cb5a18e00996e"
       },
       "arm64": {
-        "url": "https://github.com/daviaires-ux/comunidadeuxis-app/releases/download/v0.9.2-beta.11/Comunidade-UXis-Beta-Setup-arm64.exe",
-        "sha256": "d04151de6cef55b978ae3f3f3bbdb783b2fa00cfed3eb95b141934665237c98d"
+        "url": "https://github.com/daviaires-ux/comunidadeuxis-app/releases/download/v0.9.2-beta.12/Comunidade-UXis-Beta-Setup-arm64.exe",
+        "sha256": "09dd84ad296e24c318d56b4e0e0846828cbcc6657400e253587e7cef01f02f56"
       }
     }
   }
