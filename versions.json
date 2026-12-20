@@ -5,9 +5,9 @@
     "sha256": "884d8a5dc90db173f92594a32ef8b07e0b78f1662b55b4a0941c1a063c260298"
   },
   "beta": {
-    "version": "0.9.2-beta.14",
-    "url": "https://github.com/daviaires-ux/comunidadeuxis-app/releases/download/v0.9.2-beta.14/Comunidade-UXis-Beta-arm64.dmg",
-    "sha256": "85868f74183e73366ee140d6deec3890afc2eea4c76899c23ff18717a4e7c00c"
+    "version": "0.9.2-beta.15",
+    "url": "https://github.com/daviaires-ux/comunidadeuxis-app/releases/download/v0.9.2-beta.15/Comunidade-UXis-Beta-arm64.dmg",
+    "sha256": "5932bae89cb50a4f42fd654958f1a638bc946531347cdd4cd986c2d176db6b89"
   },
   "windows": {
     "stable": null,
